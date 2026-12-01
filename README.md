@@ -1,34 +1,108 @@
-## Hi, I'm Victor 👋
+<div align="center">
 
-**Data Scientist** · churn, forecasting and customer analytics · Bowie, MD
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Scientist%20%C2%B7%20Churn%2C%20Forecasting%20%26%20Customer%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Scientist"/>
 
-I turn customer and operational data into decisions: who to retain, how much to stock, and how much to trust the forecast. Analytics roots (SQL, Power BI, 80,000+ individuals analyzed in health services), now building and deploying ML with MLflow, Docker and FastAPI.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Who+should+we+retain%3F;How+much+should+we+stock+next+week%3F;How+much+can+we+trust+the+forecast%3F;I+build+the+models+that+answer+these." alt="Who should we retain? How much should we stock? How much can we trust the forecast?"/>
 
-### Featured projects
+<br/>
 
-| | Project | What it answers | Result |
-|---|---|---|---|
-| 📉 | [**Customer Churn Retention**](https://github.com/MohBuilds/customer-churn-retention) | Who should a retention campaign call, and does it pay? | ROC-AUC **0.969** · 75 of 76 churners caught with 151 calls |
-| 📦 | [**Retail Demand Forecasting**](https://github.com/MohBuilds/retail-demand-forecasting) | How much to stock next week, and how sure are we? | **4.1%** lower error than seasonal naive · 88.7% interval coverage |
-| 🚗 | [**Rider Churn Prediction**](https://github.com/MohBuilds/rider-churn-prediction) | Which riders stop riding in the next 30 days? | ROC-AUC **0.756** on 2,877 riders · leakage-tested temporal validation |
+<a href="https://www.linkedin.com/in/adegbulugbe-victor-5672201bb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:oscavicsonn@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Bowie%2C%20MD-555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bowie, MD"/>
+<img src="https://img.shields.io/badge/Open%20to-Data%20Scientist%20roles-2E7D4F?style=for-the-badge" alt="Open to Data Scientist roles"/>
 
-Every project ships with tests, CI, an API, a dashboard and an architecture diagram.
+</div>
 
-### Toolkit
+<br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?logo=mlflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+### ⚡ About me
 
-### Experience
+- 🎯 I turn customer and operational data into decisions: **who to retain, what to stock, and what it's worth**.
+- 📊 **5+ years** in analytics, from health-services data on **80,000+ individuals** to applied machine learning.
+- 📈 Improved forecast accuracy **20%** and cut data-processing time **50%** through ETL automation.
+- 🚀 I ship models, not notebooks: **MLflow, Docker, FastAPI, CI**.
 
-- **Data Science Consultant**, Amdari Inc. · 2024 – present
-- **Data Analyst**, MBI Health Services, Washington, DC · 2021 – 2024
+<br/>
 
-### Connect
+### 🛠️ Featured work
 
-[LinkedIn](https://www.linkedin.com/in/adegbulugbe-victor-5672201bb/) · [Email](mailto:oscavicsonn@gmail.com)
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 📉 [Customer Churn Retention](https://github.com/MohBuilds/customer-churn-retention)
+Who should a retention campaign call, and does it pay?
+
+**0.969** ROC-AUC<br/>
+**75 / 76** churners caught with 151 calls<br/>
+**$1,948** simulated net per campaign
+
+`scikit-learn` `SQL` `FastAPI` `MLflow`
+
+</td>
+<td width="33%" valign="top">
+
+#### 📦 [Retail Demand Forecasting](https://github.com/MohBuilds/retail-demand-forecasting)
+How much to stock next week, and how sure are we?
+
+**541,909** invoice lines<br/>
+**4.1%** lower error than seasonal naive<br/>
+**88.7%** coverage of 90% intervals
+
+`LightGBM` `SQL` `FastAPI` `MLflow`
+
+</td>
+<td width="33%" valign="top">
+
+#### 🚗 [Rider Churn Prediction](https://github.com/MohBuilds/rider-churn-prediction)
+Which riders stop riding in the next 30 days?
+
+**0.756** ROC-AUC on 2,877 riders<br/>
+**4x** churn gap, occasional vs. frequent<br/>
+Leakage-tested temporal validation
+
+`scikit-learn` `RFM` `FastAPI` `MLflow`
+
+</td>
+</tr>
+</table>
+
+<sub>Every project ships with an architecture diagram, tests, CI, an API and a dashboard.</sub>
+
+<br/>
+
+### 🧪 How I build
+
+| | |
+|---|---|
+| **Baseline first** | Every model has to beat a simple rule before it ships. |
+| **No leakage** | Grouped and time-based splits, with tests that prove it. |
+| **Calibrated** | Probabilities you can budget against, not just rankings. |
+| **Priced in dollars** | Thresholds come from costs and margins, not 0.5. |
+
+<br/>
+
+### 🧰 Toolkit
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,postgres,sklearn,docker,fastapi,aws,azure,gcp,git,githubactions&perline=10" alt="Python, PostgreSQL, scikit-learn, Docker, FastAPI, AWS, Azure, GCP, Git, GitHub Actions"/>
+</p>
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+
+<br/>
+
+### 💼 Experience
+
+| Role | Company | |
+|---|---|---|
+| **Data Science Consultant** | Amdari Inc. | 2024 – present |
+| **Data Analyst** | MBI Health Services · Washington, DC | 2021 – 2024 |
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E8C,100:1F2A44&height=100&section=footer" width="100%" alt=""/>
