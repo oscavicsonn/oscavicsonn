@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Scientist%20%C2%B7%20Churn%2C%20Forecasting%20and%20Customer%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Scientist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Analyst%20and%20Data%20Scientist%20%C2%B7%20Customer%2C%20Revenue%20and%20Retention%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Analyst and Data Scientist"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Who+should+we+retain%3F;How+much+should+we+stock+next+week%3F;How+much+can+we+trust+the+forecast%3F;I+build+the+models+that+answer+these." alt="Who should we retain? How much should we stock? How much can we trust the forecast?"/>
 
@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/adegbulugbe-victor-5672201bb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:oscavicsonn@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Bowie%2C%20MD-555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bowie, MD"/>
-<img src="https://img.shields.io/badge/Open%20to-Data%20Scientist%20roles-2E7D4F?style=for-the-badge" alt="Open to Data Scientist roles"/>
+<img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20%2F%20Scientist%20roles-2E7D4F?style=for-the-badge" alt="Open to Data Analyst and Data Scientist roles"/>
 
 </div>
 
@@ -17,8 +17,9 @@
 
 ### ⚡ About me
 
-- 🎯 I turn customer and operational data into decisions: **who to retain, what to stock, and what it's worth**.
-- 📊 **5+ years** in analytics, from health-services data on **80,000+ individuals** to applied machine learning.
+- 🎯 I turn customer data into revenue decisions: **who to retain, what to stock, and where the money comes from**.
+- 📊 **Data analyst and data scientist**, 5+ years: SQL and BI first, machine learning when it earns its place.
+- 🏥 Analyzed behavioral data on **80,000+ individuals** in health services; built the Power BI reporting managers ran on.
 - 📈 Improved forecast accuracy **20%** and cut data-processing time **50%** through ETL automation.
 - 🚀 I ship models, not notebooks: **MLflow, Docker, FastAPI, CI**.
 
@@ -42,14 +43,14 @@ Who should a retention campaign call, and does it pay?
 </td>
 <td width="33%" valign="top">
 
-#### 📦 [Retail Demand Forecasting](https://github.com/MohBuilds/retail-demand-forecasting)
-How much to stock next week, and how sure are we?
+#### 📦 [Retail Analytics & Forecasting](https://github.com/MohBuilds/retail-demand-forecasting)
+Where does revenue come from, and what do we stock next?
 
-**541,909** invoice lines<br/>
-**4.1%** lower error than seasonal naive<br/>
-**88.7%** coverage of 90% intervals
+**26%** of customers drive **68%** of revenue<br/>
+**£871K** sitting with at-risk buyers<br/>
+**88.7%** coverage of 90% forecast intervals
 
-`LightGBM` `SQL` `FastAPI` `MLflow`
+`SQL` `Tableau` `LightGBM` `MLflow`
 
 </td>
 <td width="33%" valign="top">
@@ -67,7 +68,7 @@ Leakage-tested temporal validation
 </tr>
 </table>
 
-<sub>Every project ships with an architecture diagram, tests, CI, an API and a dashboard.</sub>
+<sub>Every project ships with an architecture diagram, SQL, tests, CI and a dashboard.</sub>
 
 <br/>
 
@@ -95,6 +96,7 @@ Leakage-tested temporal validation
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 <br/>
 
