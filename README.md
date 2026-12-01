@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Scientist%20%C2%B7%20Churn%2C%20Forecasting%20%26%20Customer%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Scientist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Scientist%20%C2%B7%20Churn%2C%20Forecasting%20and%20Customer%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Scientist"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Who+should+we+retain%3F;How+much+should+we+stock+next+week%3F;How+much+can+we+trust+the+forecast%3F;I+build+the+models+that+answer+these." alt="Who should we retain? How much should we stock? How much can we trust the forecast?"/>
 
