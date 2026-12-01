@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Analyst%20and%20Data%20Scientist%20%C2%B7%20Customer%2C%20Revenue%20and%20Retention%20Analytics&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Analyst and Data Scientist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:1F4E8C&height=190&section=header&text=Victor%20Adegbulugbe&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Data%20Scientist%2C%20Analytics%20%C2%B7%20Customer%2C%20Revenue%20and%20Retention&descSize=16&descAlignY=57" width="100%" alt="Victor Adegbulugbe, Data Scientist, Analytics"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Who+should+we+retain%3F;How+much+should+we+stock+next+week%3F;How+much+can+we+trust+the+forecast%3F;I+build+the+models+that+answer+these." alt="Who should we retain? How much should we stock? How much can we trust the forecast?"/>
 
@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/adegbulugbe-victor-5672201bb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:oscavicsonn@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Bowie%2C%20MD-555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bowie, MD"/>
-<img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20%2F%20Scientist%20roles-2E7D4F?style=for-the-badge" alt="Open to Data Analyst and Data Scientist roles"/>
+<img src="https://img.shields.io/badge/Open%20to-Data%20Science%20%26%20Analytics%20roles-2E7D4F?style=for-the-badge" alt="Open to data science and analytics roles"/>
 
 </div>
 
@@ -18,9 +18,8 @@
 ### ⚡ About me
 
 - 🎯 I turn customer data into revenue decisions: **who to retain, what to stock, and where the money comes from**.
-- 📊 **Data analyst and data scientist**, 5+ years: SQL and BI first, machine learning when it earns its place.
-- 🏥 Analyzed behavioral data on **80,000+ individuals** in health services; built the Power BI reporting managers ran on.
-- 📈 Improved forecast accuracy **20%** and cut data-processing time **50%** through ETL automation.
+- 📊 **Data scientist focused on analytics**, 5+ years: SQL and BI first, machine learning when it earns its place.
+- 🏥 Started as a data analyst in health services: SQL pipelines and the Power BI reporting managers ran on.
 - 🚀 I ship models, not notebooks: **MLflow, Docker, FastAPI, CI**.
 
 <br/>
@@ -43,7 +42,7 @@ Who should a retention campaign call, and does it pay?
 </td>
 <td width="33%" valign="top">
 
-#### 📦 [Retail Analytics & Forecasting](https://github.com/MohBuilds/retail-demand-forecasting)
+#### 📦 [Retail Analytics & Forecasting](https://github.com/MohBuilds/retail-analytics-forecasting)
 Where does revenue come from, and what do we stock next?
 
 **26%** of customers drive **68%** of revenue<br/>
