@@ -45,7 +45,7 @@ Who should a retention campaign call, and does it pay?
 #### 📦 [Retail Analytics & Forecasting](https://github.com/MohBuilds/retail-analytics-forecasting)
 Where does revenue come from, and what do we stock next?
 
-**26%** of customers drive **68%** of revenue<br/>
+**26%** of customers drive **68%** of customer revenue<br/>
 **£871K** sitting with at-risk buyers<br/>
 **88.7%** coverage of 90% forecast intervals
 
