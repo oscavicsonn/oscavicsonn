@@ -7,6 +7,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/adegbulugbe-victor-5672201bb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://victor-adegbulugbe.netlify.app"><img src="https://img.shields.io/badge/Portfolio-2F5D3A?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:oscavicsonn@gmail.com"><img src="https://img.shields.io/badge/Email-1F2A44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Bowie%2C%20MD-555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bowie, MD"/>
 <img src="https://img.shields.io/badge/Open%20to-Data%20Science%20%26%20Analytics%20roles-2E7D4F?style=for-the-badge" alt="Open to data science and analytics roles"/>
